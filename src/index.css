@@ -1,0 +1,45 @@
+.toast-container {
+  position: fixed;
+  top: 0.5rem;
+  right: 1.2rem;
+}
+
+.toast-text {
+  background-color: blueviolet;
+  width: 15rem;
+  padding: 0.6rem 0.5rem;
+  border-radius: 5px;
+  color: white;
+  animation: slide 1s 1;
+  margin: 0.2rem;
+  span {
+    position: absolute;
+    right: 0.5rem;
+    top: 0.3rem;
+    cursor: pointer;
+  }
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(+100%);
+  }
+  100% {
+    transform: translateX(-0%);
+  }
+}
+
+.success {
+  background-color: #27c527;
+}
+.info {
+  background-color: orange;
+}
+
+.warning {
+  background-color: #dddd1a;
+}
+
+.error {
+  background-color: red;
+}
